@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sanika 👋
 
-<!--
-**SanikaM8/SanikaM8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Flutter Developer | AI & Machine Learning Enthusiast
 
-Here are some ideas to get you started:
+I'm passionate about building innovative, user-centric applications that solve real-world problems. I enjoy learning new technologies and developing software that creates meaningful impact.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Technical Skills
+- Flutter
+- Python
+- PHP
+- MySQL
+- Git & GitHub
+- REST APIs
+
+## 🌱 Currently Learning
+- Flutter Development
+- AI & Machine Learning
+- Backend Development
+- UI/UX Design
+
+## 📂 Featured Projects
+- 🚀 CleanCampus AI
+- 💰 AI Expense Predictor
+- 📱 Flutter Applications
+- 🐍 Python Projects
+
+## 🎯 Career Goal
+To become a skilled Software Developer specializing in AI-powered mobile and web applications.
+
+## 📫 Connect With Me
+- GitHub: https://github.com/SanikaM8
